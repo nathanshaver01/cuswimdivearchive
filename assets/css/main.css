@@ -748,6 +748,11 @@ td:hover{
     padding: 3px;
     text-align: center;
 }
+.caption1 {
+    font-size:8.5pt;
+    padding: 3px;
+    text-align: center;
+}
 #main-archive {
     padding-top: 15px;
     padding-top: 15px;
@@ -1163,6 +1168,9 @@ small {
     .caption {
         font-size:8.8pt;
     }
+    .caption1 {
+        font-size:7.5pt;
+    }
 }
 @media screen and (max-width: 480px) {
     .nocolumn {
@@ -1218,6 +1226,9 @@ small {
     }
     .caption {
         font-size:8.1pt;
+    }
+    .caption1 {
+        font-size:6.8pt;
     }
   }
 /*---------------------------------------------
