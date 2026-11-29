@@ -98,6 +98,7 @@ body {font-family: "Lato", sans-serif;}
 }
 .rosterPhoto div{ 
     position: absolute; 
+    text-align:right;
     bottom: 10px; 
     right: 0; 
     background: black; 
@@ -109,11 +110,11 @@ body {font-family: "Lato", sans-serif;}
     transition: visibility 0s, opacity 0.5s linear; 
 }
 .rosterPhoto:hover div{ 
- max-width: 600px; 
- padding: 8px 15px; 
- visibility: visible; 
- opacity: 0.8;  
-} 
+    max-width: 600px; 
+    padding: 8px 15px; 
+    visibility: visible; 
+    opacity: 0.8;  
+}
 
 /* Style the tab content */
 .tabcontent {
