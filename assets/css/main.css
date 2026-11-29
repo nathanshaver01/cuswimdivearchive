@@ -1052,7 +1052,7 @@ small {
         font-size: 1.3em;   
     }
     .rosterPhoto div{ 
-        top: 40%; 
+        top: 700px; 
         right: 5%; 
     }
     .rosterPhoto:hover div{ 
@@ -1146,7 +1146,7 @@ small {
         max-width: 40px;
     }
     .rosterPhoto div{ 
-        top: 35%; 
+        top: 550px; 
         right: 3%; 
     }
     .rosterPhoto:hover div{ 
@@ -1269,7 +1269,7 @@ small {
         font-size:6.8pt;
     }
     .rosterPhoto div{ 
-        top: 42%; 
+        top: 575px; 
         right: 2.5%; 
     }
     .rosterPhoto:hover div{ 
