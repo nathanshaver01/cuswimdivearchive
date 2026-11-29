@@ -93,10 +93,13 @@ body {font-family: "Lato", sans-serif;}
     image-rendering: auto;
     width: 100%;
 }
+.rosterPhoto{
+    position:relative;
+}
 .rosterPhoto div{ 
     position: absolute; 
-    top: 50%; 
-    right: 5%; 
+    bottom: 10px; 
+    right: 0; 
     background: black; 
     color: white; 
     margin-bottom: 5px; 
@@ -105,11 +108,8 @@ body {font-family: "Lato", sans-serif;}
     -webkit-transition: visibility 0s, opacity 0.5s linear;  
     transition: visibility 0s, opacity 0.5s linear; 
 }
-.rosterPhoto:hover{
-    cursor: pointer;
-}
 .rosterPhoto:hover div{ 
- width: 300px; 
+ max-width: 600px; 
  padding: 8px 15px; 
  visibility: visible; 
  opacity: 0.8;  
@@ -1052,11 +1052,11 @@ small {
         font-size: 1.3em;   
     }
     .rosterPhoto div{ 
-        top: 700px; 
-        right: 5%; 
+        bottom: 10px; 
+        right: 0; 
     }
     .rosterPhoto:hover div{ 
-        width: 250px; 
+        max-width: 400px; 
         padding: 6px 12px; 
     } 
     
@@ -1146,15 +1146,14 @@ small {
         max-width: 40px;
     }
     .rosterPhoto div{ 
-        top: 550px; 
-        right: 3%; 
+        bottom: 10px; 
+        right: 0; 
     }
     .rosterPhoto:hover div{ 
-        width: 250px; 
+        max-width: 400px; 
         padding: 6px 12px; 
         font-size:8pt;
     } 
-    
 }
 /*---------------------------------------------
 ----------------extra styles------------------
@@ -1269,11 +1268,11 @@ small {
         font-size:6.8pt;
     }
     .rosterPhoto div{ 
-        top: 575px; 
-        right: 2.5%; 
+        bottom: 10px; 
+        right: 0; 
     }
     .rosterPhoto:hover div{ 
-        width: 225px; 
+        max-width: 350px; 
         padding: 6px 12px; 
         font-size:7pt;
     } 
