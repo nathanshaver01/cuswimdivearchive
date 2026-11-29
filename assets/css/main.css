@@ -93,6 +93,27 @@ body {font-family: "Lato", sans-serif;}
     image-rendering: auto;
     width: 100%;
 }
+.rosterPhoto div{ 
+    position: absolute; 
+    top: 50%; 
+    right: 5%; 
+    background: black; 
+    color: white; 
+    margin-bottom: 5px; 
+    opacity: 0; 
+    visibility: hidden; 
+    -webkit-transition: visibility 0s, opacity 0.5s linear;  
+    transition: visibility 0s, opacity 0.5s linear; 
+}
+.rosterPhoto:hover{
+    cursor: pointer;
+}
+.rosterPhoto:hover div{ 
+ width: 300px; 
+ padding: 8px 15px; 
+ visibility: visible; 
+ opacity: 0.8;  
+} 
 
 /* Style the tab content */
 .tabcontent {
@@ -1030,6 +1051,14 @@ small {
     #home-info h3 {
         font-size: 1.3em;   
     }
+    .rosterPhoto div{ 
+        top: 40%; 
+        right: 5%; 
+    }
+    .rosterPhoto:hover div{ 
+        width: 250px; 
+        padding: 6px 12px; 
+    } 
     
 }
 
@@ -1116,6 +1145,15 @@ small {
     .dropdown-content {
         max-width: 40px;
     }
+    .rosterPhoto div{ 
+        top: 35%; 
+        right: 3%; 
+    }
+    .rosterPhoto:hover div{ 
+        width: 250px; 
+        padding: 6px 12px; 
+        font-size:8pt;
+    } 
     
 }
 /*---------------------------------------------
@@ -1230,6 +1268,15 @@ small {
     .caption1 {
         font-size:6.8pt;
     }
+    .rosterPhoto div{ 
+        top: 42%; 
+        right: 2.5%; 
+    }
+    .rosterPhoto:hover div{ 
+        width: 225px; 
+        padding: 6px 12px; 
+        font-size:7pt;
+    } 
   }
 /*---------------------------------------------
 ----------------mobile styles------------------
